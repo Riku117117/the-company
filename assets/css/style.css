@@ -1,0 +1,8 @@
+.list-icon{
+    font-size:3rem;
+}
+.list-img{
+    height:3rem;
+    width:3rem;
+    object-fit:cover;
+}
